@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <g id="check_inactive" transform="translate(-81 -297)">
+    <circle id="Oval" cx="8" cy="8" r="8" transform="translate(81 297)" fill="#c4c4c4"/>
+    <g id="Icons_16px_Check" data-name="Icons/16px/Check" transform="translate(86.143 303)">
+      <path id="Path" d="M4.854.148a.5.5,0,0,1,.713.713L2.541,3.886a.5.5,0,0,1-.713,0L.148,2.205a.5.5,0,0,1,.713-.713L2.185,2.816Z" transform="translate(0 0)" fill="#fff"/>
+    </g>
+  </g>
+</svg>
