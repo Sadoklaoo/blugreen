@@ -773,12 +773,14 @@ class ProductDetailsScreen extends StatelessWidget {
                   allergiesSetted: false,
                   title: "title",
                   price: 140,
+                  isWhite: false,
                   thumbColor: ThemeColors.pulseColor,
                   ingredientsCounts: [10, 2, 3]),
               ProductListItem(
                   isDiscounted: true,
                   discountPercentage: 20,
                   allergiesSetted: true,
+                  isWhite: false,
                   title: "Test",
                   price: 140,
                   thumbColor: ThemeColors.redColor,
@@ -821,23 +823,23 @@ class ProductDetailsScreen extends StatelessWidget {
   Widget buildBoxesCarousel() {
     const List<Widget> boxes = [
       BoxListItem(
-          isDiscounted: true,
-          discountPercentage: 20,
-          title: "Ombre zest d`orange",
-          price: 250,
-          ingredientsCounts: [3, 1, 2]),
+        isDiscounted: true,
+        discountPercentage: 20,
+        title: "Ombre zest d`orange",
+        price: 250,
+      ),
       BoxListItem(
-          isDiscounted: false,
-          discountPercentage: 20,
-          title: "Ombre zest d`orange",
-          price: 250,
-          ingredientsCounts: [3, 1, 2]),
+        isDiscounted: false,
+        discountPercentage: 20,
+        title: "Ombre zest d`orange",
+        price: 250,
+      ),
       BoxListItem(
-          isDiscounted: true,
-          discountPercentage: 50,
-          title: "Ombre zest d`orange",
-          price: 250,
-          ingredientsCounts: [3, 1, 2]),
+        isDiscounted: true,
+        discountPercentage: 50,
+        title: "Ombre zest d`orange",
+        price: 250,
+      ),
     ];
 
     return CarouselSlider(
@@ -845,7 +847,7 @@ class ProductDetailsScreen extends StatelessWidget {
       options: CarouselOptions(
         height: 170.h,
         aspectRatio: 16 / 9,
-        viewportFraction: 1,
+        viewportFraction: 1.05,
         initialPage: 0,
         enableInfiniteScroll: true,
         reverse: false,

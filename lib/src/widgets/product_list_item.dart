@@ -21,6 +21,7 @@ class ProductListItem extends StatelessWidget {
   final String title;
   final double price;
   final List<int> ingredientsCounts;
+  final bool isWhite;
   //final onPressed ontap;
 
   const ProductListItem({
@@ -31,6 +32,7 @@ class ProductListItem extends StatelessWidget {
     required this.price,
     required this.ingredientsCounts,
     required this.thumbColor,
+    required this.isWhite,
   });
 
   @override
@@ -61,14 +63,23 @@ class ProductListItem extends StatelessWidget {
                 child: Container(
                   decoration: BoxDecoration(
                       color: ThemeColors.imageGreyColor,
-                      borderRadius: BorderRadius.circular(5)),
+                      borderRadius: BorderRadius.circular(5.r)),
                   child: Stack(
                     // ignore: deprecated_member_use
                     overflow: Overflow.visible,
                     children: [
                       Center(
-                          child: Image.asset("assets/images/mousse.jpg",
-                              fit: BoxFit.fitWidth, )),
+                          child: Container(
+                        decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(5.r)),
+                        child: ClipRRect(
+                          borderRadius: BorderRadius.circular(5.r),
+                          child: Image.asset(
+                            "assets/images/mousse.jpg",
+                            fit: BoxFit.fill,
+                          ),
+                        ),
+                      )),
                       buildDiscount(),
                       buildAllergyTolerence()
                     ],
@@ -81,7 +92,7 @@ class ProductListItem extends StatelessWidget {
               Text(
                 title,
                 overflow: TextOverflow.ellipsis,
-                style: itemTitleTextStyle,
+                style: isWhite ? itemTitleWhiteTextStyle : itemTitleTextStyle,
               ),
               SizedBox(
                 height: 8.h,
@@ -91,7 +102,8 @@ class ProductListItem extends StatelessWidget {
                 children: [
                   Text(
                     '$price DT',
-                    style: itemPriceTextStyle,
+                    style:
+                        isWhite ? itemPriceWhiteTextStyle : itemPriceTextStyle,
                   ),
                   buildIngredientsCount()
                 ],

@@ -142,23 +142,23 @@ class HomeFragement extends GetView<HomeFragmentController> {
   Widget buildBoxesCarousel() {
     const List<Widget> boxes = [
       BoxListItem(
-          isDiscounted: true,
-          discountPercentage: 20,
-          title: "Ombre zest d`orange",
-          price: 250,
-          ingredientsCounts: [3, 1, 2]),
+        isDiscounted: true,
+        discountPercentage: 20,
+        title: "Ombre zest d`orange",
+        price: 250,
+      ),
       BoxListItem(
-          isDiscounted: false,
-          discountPercentage: 20,
-          title: "Ombre zest d`orange",
-          price: 250,
-          ingredientsCounts: [3, 1, 2]),
+        isDiscounted: false,
+        discountPercentage: 20,
+        title: "Ombre zest d`orange",
+        price: 250,
+      ),
       BoxListItem(
-          isDiscounted: true,
-          discountPercentage: 50,
-          title: "Ombre zest d`orange",
-          price: 250,
-          ingredientsCounts: [3, 1, 2]),
+        isDiscounted: true,
+        discountPercentage: 50,
+        title: "Ombre zest d`orange",
+        price: 250,
+      ),
     ];
 
     return CarouselSlider(
@@ -166,11 +166,11 @@ class HomeFragement extends GetView<HomeFragmentController> {
       options: CarouselOptions(
         height: 170.h,
         aspectRatio: 16 / 9,
-        viewportFraction: 1,
+        viewportFraction: 1.05,
         initialPage: 0,
         enableInfiniteScroll: true,
         reverse: false,
-        autoPlay: true,
+        autoPlay: false,
         autoPlayInterval: const Duration(seconds: 5),
         autoPlayAnimationDuration: const Duration(milliseconds: 1000),
         autoPlayCurve: Curves.fastOutSlowIn,

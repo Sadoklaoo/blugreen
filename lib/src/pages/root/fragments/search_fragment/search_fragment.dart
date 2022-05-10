@@ -123,6 +123,7 @@ class SearchScreen extends StatelessWidget {
                     title: "title $index",
                     price: index.toDouble(),
                     ingredientsCounts: const [1, 2, 3],
+                    isWhite: false,
                     thumbColor: ThemeColors.blackColor);
               })
         ],
