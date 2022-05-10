@@ -28,6 +28,7 @@ import 'package:bluegreen_app/src/pages/intro/intro_binding.dart';
 import 'package:bluegreen_app/src/pages/login/login.dart';
 import 'package:bluegreen_app/src/pages/notification/notification.dart';
 import 'package:bluegreen_app/src/pages/notification/notification_binding.dart';
+import 'package:bluegreen_app/src/pages/order_pending/order_pending.dart';
 import 'package:bluegreen_app/src/pages/other_profile/other_profile.dart';
 import 'package:bluegreen_app/src/pages/other_profile/other_profile_binding.dart';
 import 'package:bluegreen_app/src/pages/other_profile/other_profile_info/other_profile_info.dart';
@@ -36,6 +37,8 @@ import 'package:bluegreen_app/src/pages/otp/otp.dart';
 import 'package:bluegreen_app/src/pages/otp/otp_binding.dart';
 import 'package:bluegreen_app/src/pages/parrainage/parrainage.dart';
 import 'package:bluegreen_app/src/pages/parrainage/parrainage_binding.dart';
+import 'package:bluegreen_app/src/pages/payment_options/payment_options.dart';
+import 'package:bluegreen_app/src/pages/payment_options/payment_options_binding.dart';
 import 'package:bluegreen_app/src/pages/phone_verified/phone_verified.dart';
 import 'package:bluegreen_app/src/pages/profile/profile.dart';
 import 'package:bluegreen_app/src/pages/profiles/profiles.dart';
@@ -205,7 +208,6 @@ class MyApp extends StatelessWidget {
                 name: "/other_profile",
                 page: () => const OtherProfileScreen(),
                 binding: OtherProfileBinding()),
-
             GetPage(
                 name: "/other_profile_info",
                 page: () => const OtherProfileInfoScreen(),
@@ -216,17 +218,28 @@ class MyApp extends StatelessWidget {
             ),
             GetPage(
                 name: "/diagnosis_result",
-                page: () =>  DiagnosisResultsScreen(),
-                binding: DiagnosisResultBinding()
-                ),
+                page: () => DiagnosisResultsScreen(),
+                binding: DiagnosisResultBinding()),
+            GetPage(
+                name: "/payment_options",
+                page: () => const PaymentOptionsScreen(),
+                binding: PaymentOptionsBinding()),
+            GetPage(
+              name: "/order_pending",
+              page: () => const OrderPendingScreen(
+                isPaid: false,
+                isShippment: true,
+              ),
+            ),
+
             /*GetPage(
               name: "/product_details",
               page: () => ProductDetailsScreen(),
               binding: ProductDetailsBinding(),
             ),*/
           ],
-        //  initialRoute: '/welcome',
-          initialRoute: '/diagnosis_result',
+          initialRoute: '/welcome',
+          //  initialRoute: '/diagnosis_result',
         ),
         designSize: const Size(375, 812),
       ),

@@ -58,16 +58,19 @@ class HomeFragmentController extends GetxController
         title: "Mousse Onctueuse Nettoyante - Visage et Yeux, FACE CLEANSING",
         price: 43,
         thumbColor: ThemeColors.pulseColor,
+        isWhite: false,
         ingredientsCounts: [16, 8, 2]),
     ProductListItem(
         isDiscounted: true,
         discountPercentage: 20,
         allergiesSetted: true,
+        isWhite: false,
         title: "Mousse Onctueuse Nettoyante - Visage et Yeux, FACE CLEANSING",
         price: 43,
         thumbColor: ThemeColors.redColor,
         ingredientsCounts: [16, 8, 2]),
     ProductListItem(
+      isWhite: false,
         isDiscounted: false,
         discountPercentage: 20,
         allergiesSetted: true,
@@ -76,6 +79,7 @@ class HomeFragmentController extends GetxController
         thumbColor: ThemeColors.pulseColor,
         ingredientsCounts: [16, 8, 2]),
     ProductListItem(
+      isWhite: false,
         isDiscounted: true,
         discountPercentage: 20,
         allergiesSetted: false,

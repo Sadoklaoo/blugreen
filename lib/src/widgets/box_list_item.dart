@@ -10,7 +10,6 @@ class BoxListItem extends StatelessWidget {
   final int discountPercentage;
   final String title;
   final double price;
-  final List<int> ingredientsCounts;
 
   // ignore: use_key_in_widget_constructors
   const BoxListItem({
@@ -18,7 +17,6 @@ class BoxListItem extends StatelessWidget {
     required this.discountPercentage,
     required this.title,
     required this.price,
-    required this.ingredientsCounts,
   });
 
   @override
@@ -37,10 +35,8 @@ class BoxListItem extends StatelessWidget {
               padding: EdgeInsets.only(left: 30.0.w),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisAlignment: MainAxisAlignment.spaceAround,
                 children: [
-                  SizedBox(
-                    height: 24.5.h,
-                  ),
                   SizedBox(
                     width: 120.w,
                     child: Text(
@@ -48,15 +44,9 @@ class BoxListItem extends StatelessWidget {
                       style: boxTitleTextStyle,
                     ),
                   ),
-                  SizedBox(
-                    height: 8.h,
-                  ),
                   Text(
                     '$price DT',
                     style: boxPriceTextStyle,
-                  ),
-                  SizedBox(
-                    height: 8.h,
                   ),
                 ],
               ),
@@ -88,46 +78,6 @@ class BoxListItem extends StatelessWidget {
         ShimmerWidget.circular(width: 15.w, height: 15.h),
         ShimmerWidget.circular(width: 15.w, height: 15.h),
         ShimmerWidget.circular(width: 15.w, height: 15.h),
-      ],
-    );
-  }
-
-  buildIngredientsCount() {
-    int greenCount = ingredientsCounts[0];
-    int yellowCount = ingredientsCounts[1];
-    int redCount = ingredientsCounts[2];
-    return Row(
-      children: [
-        Text('$greenCount'),
-        Padding(
-          padding: EdgeInsets.symmetric(horizontal: 2.w),
-          child: Container(
-            width: 8.w,
-            height: 8.h,
-            decoration: const BoxDecoration(
-                color: ThemeColors.greenIngrColor, shape: BoxShape.circle),
-          ),
-        ),
-        Text('$yellowCount'),
-        Padding(
-          padding: EdgeInsets.symmetric(horizontal: 2.w),
-          child: Container(
-            width: 8.w,
-            height: 8.h,
-            decoration: const BoxDecoration(
-                color: ThemeColors.yellowIngrColor, shape: BoxShape.circle),
-          ),
-        ),
-        Text('$redCount'),
-        Padding(
-          padding: EdgeInsets.only(left: 2.0.w),
-          child: Container(
-            width: 8.w,
-            height: 8.h,
-            decoration: const BoxDecoration(
-                color: ThemeColors.redIngrColor, shape: BoxShape.circle),
-          ),
-        ),
       ],
     );
   }

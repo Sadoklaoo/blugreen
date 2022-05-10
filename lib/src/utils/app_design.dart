@@ -151,6 +151,14 @@ var itemTitleTextStyle = TextStyle(
   fontSize: 12.sp,
 );
 
+var itemTitleWhiteTextStyle = TextStyle(
+  color: ThemeColors.whiteColor,
+  fontWeight: FontWeight.normal,
+  fontFamily: 'Poppins',
+  letterSpacing: -0.5,
+  fontSize: 12.sp,
+);
+
 /// add to cart text style
 var actionButtonTitleTextStyle = TextStyle(
   color: ThemeColors.textColor,
@@ -190,6 +198,13 @@ var boxTitleTextStyle = TextStyle(
 /// item price text style
 var itemPriceTextStyle = TextStyle(
   color: ThemeColors.textColor,
+  fontWeight: FontWeight.w500,
+  fontFamily: 'Poppins',
+  fontSize: 18.sp,
+);
+
+var itemPriceWhiteTextStyle = TextStyle(
+  color: ThemeColors.whiteColor,
   fontWeight: FontWeight.w500,
   fontFamily: 'Poppins',
   fontSize: 18.sp,

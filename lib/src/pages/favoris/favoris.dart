@@ -98,6 +98,7 @@ class FavorisScreen extends StatelessWidget {
                               return Stack(
                                 children: [
                                   ProductListItem(
+                                        isWhite: false,
                                       isDiscounted: true,
                                       discountPercentage: 10,
                                       allergiesSetted: false,
