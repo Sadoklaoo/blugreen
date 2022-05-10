@@ -28,7 +28,8 @@ import 'package:bluegreen_app/src/pages/intro/intro_binding.dart';
 import 'package:bluegreen_app/src/pages/login/login.dart';
 import 'package:bluegreen_app/src/pages/notification/notification.dart';
 import 'package:bluegreen_app/src/pages/notification/notification_binding.dart';
-import 'package:bluegreen_app/src/pages/order_pending/order_pending.dart';
+import 'package:bluegreen_app/src/pages/order_confirmation/order_confirmation.dart';
+import 'package:bluegreen_app/src/pages/order_confirmation/order_confirmation_binding.dart';
 import 'package:bluegreen_app/src/pages/other_profile/other_profile.dart';
 import 'package:bluegreen_app/src/pages/other_profile/other_profile_binding.dart';
 import 'package:bluegreen_app/src/pages/other_profile/other_profile_info/other_profile_info.dart';
@@ -224,12 +225,15 @@ class MyApp extends StatelessWidget {
                 name: "/payment_options",
                 page: () => const PaymentOptionsScreen(),
                 binding: PaymentOptionsBinding()),
+
+                GetPage(
+                name: "/payment_options",
+                page: () => const PaymentOptionsScreen(),
+                binding: PaymentOptionsBinding()),
             GetPage(
-              name: "/order_pending",
-              page: () => const OrderPendingScreen(
-                isPaid: false,
-                isShippment: true,
-              ),
+              name: "/order_confirmation",
+              page: () =>  OrderConfirmationScreen(),
+              binding: OrderConfirmationsBinding()
             ),
 
             /*GetPage(

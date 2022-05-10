@@ -69,7 +69,7 @@ class CartFragement extends GetView<CartFragmentController> {
                                   width: 315.w, height: 48.h),
                               child: ElevatedButton(
                                 onPressed: () {
-                                  Get.toNamed("/order_pending");
+                                  Get.toNamed("/order_confirmation");
                                 },
                                 child: Text(
                                   "Payer",

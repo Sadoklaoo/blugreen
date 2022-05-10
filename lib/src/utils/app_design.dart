@@ -124,6 +124,29 @@ var drawerTextStyle = TextStyle(
   fontSize: 16.sp,
 );
 
+var confirmationHintTextStyle = TextStyle(
+  color: ThemeColors.textColor.withOpacity(0.5),
+  fontWeight: FontWeight.normal,
+  fontFamily: 'Source Serif Pro',
+  letterSpacing: -0.5,
+  fontSize: 11.sp,
+);
+
+var confirmationHint2TextStyle = TextStyle(
+  color: ThemeColors.textColor.withOpacity(0.5),
+  fontWeight: FontWeight.normal,
+  fontFamily: 'Poppins',
+  letterSpacing: -0.5,
+  fontSize: 11.sp,
+);
+var confirmationTextStyle = TextStyle(
+  color: ThemeColors.textColor,
+  fontWeight: FontWeight.w600,
+  fontFamily: 'Source Serif Pro',
+  letterSpacing: -0.5,
+  fontSize: 15.sp,
+);
+
 /// Marque text style
 var marqueHomeTextStyle = TextStyle(
   color: ThemeColors.blackColor,
@@ -549,6 +572,13 @@ var chipUnselected = TextStyle(
   fontSize: 14.sp,
 );
 
+var locationSelectedTS = TextStyle(
+  color: ThemeColors.whiteColor,
+  fontWeight: FontWeight.w600,
+  fontFamily: 'Source Serif pro',
+  fontSize: 13.sp,
+);
+
 var filterTitle = TextStyle(
   color: ThemeColors.primaryColor,
   fontWeight: FontWeight.w500,
@@ -645,6 +675,13 @@ var cartTotalTitle = TextStyle(
   fontSize: 16.sp,
 );
 
+var cartTotalTitleWhite = TextStyle(
+  color: ThemeColors.whiteColor,
+  fontWeight: FontWeight.bold,
+  fontFamily: 'Circe',
+  fontSize: 20.sp,
+);
+
 // Choix Livraison
 
 var shippmentChoiceTitleEnable = TextStyle(
@@ -687,6 +724,13 @@ var preoccupations = TextStyle(
   fontWeight: FontWeight.normal,
   fontFamily: 'Poppins',
   fontSize: 10.sp,
+);
+
+var distanceConfirmationTS = TextStyle(
+  color: ThemeColors.whiteColor,
+  fontWeight: FontWeight.w300,
+  fontFamily: 'Poppins',
+  fontSize: 11.sp,
 );
 
 var selectedLabel = TextStyle(

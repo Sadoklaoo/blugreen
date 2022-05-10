@@ -93,7 +93,7 @@ class LoginScreen extends StatelessWidget {
                       height: 40.h,
                     ),
                     Padding(
-                      padding: EdgeInsets.only(left: 30.0.w, right: 30.0.w),
+                      padding: EdgeInsets.symmetric(horizontal: 30.0.w),
                       child: TextFormField(
                         decoration: const InputDecoration(
                           labelText: "Email",

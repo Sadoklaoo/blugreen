@@ -36,7 +36,7 @@ class OrderPendingScreen extends StatelessWidget {
                   GestureDetector(
                     behavior: HitTestBehavior.translucent,
                     onTap: () {
-                      // Get.back();
+                      Get.back();
                     },
                     child: Padding(
                       padding: EdgeInsets.only(right: 20.0.w),
@@ -96,36 +96,40 @@ class OrderPendingScreen extends StatelessWidget {
                   ),
                 ),
               ),
-              Padding(
-                padding: EdgeInsets.only(top: 20.0.h, left: 30.w, right: 30.w),
-                child: ClipRRect(
-                  child: Container(
-                      decoration: BoxDecoration(
-                          color: ThemeColors.redColor,
-                          borderRadius: BorderRadius.circular(10.r)),
-                      padding: EdgeInsets.symmetric(
-                          vertical: 20.h, horizontal: 20.w),
-                      child: Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                        children: [
-                          Center(
-                            child: SvgPicture.asset('assets/icons/i_icon.svg'),
-                          ),
-                          Expanded(
-                            child: Padding(
-                              padding: EdgeInsets.only(left: 20.w),
-                              child: Text(
-                                isShippment
-                                    ? 'Le payment se fera à la livraison.'
-                                    : 'Le payment se fera au point de relais Directement.',
-                                style: redBannerTextStyle,
-                              ),
-                            ),
-                          ),
-                        ],
-                      )),
-                ),
-              ),
+              !isPaid
+                  ? Padding(
+                      padding:
+                          EdgeInsets.only(top: 20.0.h, left: 30.w, right: 30.w),
+                      child: ClipRRect(
+                        child: Container(
+                            decoration: BoxDecoration(
+                                color: ThemeColors.redColor,
+                                borderRadius: BorderRadius.circular(10.r)),
+                            padding: EdgeInsets.symmetric(
+                                vertical: 20.h, horizontal: 20.w),
+                            child: Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                              children: [
+                                Center(
+                                  child: SvgPicture.asset(
+                                      'assets/icons/i_icon.svg'),
+                                ),
+                                Expanded(
+                                  child: Padding(
+                                    padding: EdgeInsets.only(left: 20.w),
+                                    child: Text(
+                                      isShippment
+                                          ? 'Le payment se fera à la livraison.'
+                                          : 'Le payment se fera au point de relais Directement.',
+                                      style: redBannerTextStyle,
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            )),
+                      ),
+                    )
+                  : Container(),
               SizedBox(
                 height: 110.h,
               ),

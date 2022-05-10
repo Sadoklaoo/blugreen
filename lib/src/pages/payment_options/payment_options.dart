@@ -61,21 +61,25 @@ class PaymentOptionsScreen extends StatelessWidget {
         child: InkWell(
           borderRadius: BorderRadius.circular(15.r),
           onTap: () {},
-          child: Padding(
-            padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 20.h),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.max,
-              children: [
-                Text(
-                  title,
-                  style: shippmentChoiceTitleEnable,
-                ),
-                Text(
-                  desc,
-                  style: shippmentChoiceDescEnable,
-                )
-              ],
+          child: SizedBox(
+            width: 700.w,
+            height: 110.h,
+            child: Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 20.h),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.max,
+                children: [
+                  Text(
+                    title,
+                    style: shippmentChoiceTitleEnable,
+                  ),
+                  Text(
+                    desc,
+                    style: shippmentChoiceDescEnable,
+                  )
+                ],
+              ),
             ),
           ),
         ),
