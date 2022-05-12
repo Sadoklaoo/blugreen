@@ -192,7 +192,7 @@ class OrderConfirmationScreen extends StatelessWidget {
                             BoxConstraints.tightFor(width: 240.w, height: 44.h),
                         child: ElevatedButton(
                           onPressed: () {
-                            // Get.toNamed("/signup_username");
+                            Get.toNamed("/payment_card_options");
                           },
                           child: Text(
                             'Confirmer',

@@ -48,9 +48,12 @@ mixin ThemeColors {
   static const Color hintGreyColor = Color(0xffC3C3C3);
   static const Color searchborderGreyColor = Color(0xffE2E2E2);
   static const Color textGreyColor = Color(0xffBFBFBF);
+  static const Color greyBankColor = Color(0xffE1E4E6);
   static const Color textColor = Color(0xff272833);
+  static const Color greyCardColor = Color(0xff8F94A2);
   static const Color notifiColor = Color(0xff535353);
   static  Color textWithOpColor = const Color(0xff272833).withOpacity(0.7);
+  static  Color textWithOpColor05 = const Color(0xff272833).withOpacity(0.5);
   static const Color text2Color = Color(0xff174958);
   static const Color fidPointColor = Color(0xff89B2B4);
   static const Color dotColor = Color(0xff1B5C62);

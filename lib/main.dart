@@ -38,6 +38,8 @@ import 'package:bluegreen_app/src/pages/otp/otp.dart';
 import 'package:bluegreen_app/src/pages/otp/otp_binding.dart';
 import 'package:bluegreen_app/src/pages/parrainage/parrainage.dart';
 import 'package:bluegreen_app/src/pages/parrainage/parrainage_binding.dart';
+import 'package:bluegreen_app/src/pages/payment_card_options/payment_card_options.dart';
+import 'package:bluegreen_app/src/pages/payment_card_options/payment_card_options_binding.dart';
 import 'package:bluegreen_app/src/pages/payment_options/payment_options.dart';
 import 'package:bluegreen_app/src/pages/payment_options/payment_options_binding.dart';
 import 'package:bluegreen_app/src/pages/phone_verified/phone_verified.dart';
@@ -225,17 +227,14 @@ class MyApp extends StatelessWidget {
                 name: "/payment_options",
                 page: () => const PaymentOptionsScreen(),
                 binding: PaymentOptionsBinding()),
-
-                GetPage(
-                name: "/payment_options",
-                page: () => const PaymentOptionsScreen(),
-                binding: PaymentOptionsBinding()),
             GetPage(
-              name: "/order_confirmation",
-              page: () =>  OrderConfirmationScreen(),
-              binding: OrderConfirmationsBinding()
-            ),
-
+                name: "/order_confirmation",
+                page: () => OrderConfirmationScreen(),
+                binding: OrderConfirmationsBinding()),
+            GetPage(
+                name: "/payment_card_options",
+                page: () => const PaymentCardOptionsScreen(),
+                binding: PaymentCardOptionsBinding()),
             /*GetPage(
               name: "/product_details",
               page: () => ProductDetailsScreen(),

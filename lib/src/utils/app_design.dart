@@ -59,6 +59,13 @@ var boxListTitleTextStyle = TextStyle(
   fontSize: 20.sp,
 );
 
+var cardNumber = TextStyle(
+  color: ThemeColors.whiteColor,
+  fontWeight: FontWeight.normal,
+  fontFamily: 'DMSerifDisplay',
+  fontSize: 24.sp,
+);
+
 /// Home Screen Tabs text style
 var callToActionTextStyle = TextStyle(
   color: ThemeColors.thirdColor,
@@ -72,6 +79,20 @@ var remiseTextStyle = TextStyle(
   color: ThemeColors.whiteColor,
   fontWeight: FontWeight.normal,
   fontFamily: 'Source Serif Pro',
+  letterSpacing: -0.5,
+  fontSize: 12.sp,
+);
+var textCard = TextStyle(
+  color: ThemeColors.whiteColor.withOpacity(0.3),
+  fontWeight: FontWeight.normal,
+  fontFamily: 'Source Serif Pro',
+  fontSize: 12.sp,
+);
+
+var labelStyle = TextStyle(
+  color: ThemeColors.textColor.withOpacity(0.5),
+  fontWeight: FontWeight.normal,
+  fontFamily: 'Poppins',
   letterSpacing: -0.5,
   fontSize: 12.sp,
 );
@@ -565,6 +586,13 @@ var chipSelected = TextStyle(
   fontFamily: 'Source Serif pro',
   fontSize: 14.sp,
 );
+
+var cardExpDate = TextStyle(
+  color: ThemeColors.textColor,
+  fontWeight: FontWeight.normal,
+  fontFamily: 'Source Serif pro',
+  fontSize: 12.sp,
+);
 var chipUnselected = TextStyle(
   color: ThemeColors.textColor,
   fontWeight: FontWeight.normal,
@@ -680,6 +708,27 @@ var cartTotalTitleWhite = TextStyle(
   fontWeight: FontWeight.bold,
   fontFamily: 'Circe',
   fontSize: 20.sp,
+);
+
+var cartTotalTitleBlack = TextStyle(
+  color: ThemeColors.blackColor,
+  fontWeight: FontWeight.bold,
+  fontFamily: 'Circe',
+  fontSize: 20.sp,
+);
+
+var cardTitle = TextStyle(
+  color: ThemeColors.textColor,
+  fontWeight: FontWeight.bold,
+  fontFamily: 'Circe',
+  fontSize: 18.sp,
+);
+
+var cardDesc = TextStyle(
+  color: ThemeColors.greyCardColor,
+  fontWeight: FontWeight.bold,
+  fontFamily: 'Circe',
+  fontSize: 14.sp,
 );
 
 // Choix Livraison
