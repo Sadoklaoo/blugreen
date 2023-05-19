@@ -1,8 +1,8 @@
 // ignore_for_file: file_names, unused_local_variable
 
-import 'package:bluegreen_app/src/services/CategoryService.dart';
-import 'package:bluegreen_app/src/services/DiagnosisService.dart';
-import 'package:bluegreen_app/src/services/UserProfileService.dart';
+import 'package:bluegreen/src/services/CategoryService.dart';
+import 'package:bluegreen/src/services/DiagnosisService.dart';
+import 'package:bluegreen/src/services/UserProfileService.dart';
 
 void main() {
   //Service Setup

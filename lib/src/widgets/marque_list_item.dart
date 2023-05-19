@@ -1,8 +1,8 @@
 // ignore_for_file: use_key_in_widget_constructors
 
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/shimmer_widget.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/shimmer_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';

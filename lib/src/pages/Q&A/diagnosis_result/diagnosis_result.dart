@@ -1,13 +1,12 @@
 // ignore_for_file: import_of_legacy_library_into_null_safe
 
-import 'package:bluegreen_app/src/pages/Q&A/diagnosis_result/diagnosis_result_controller.dart';
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/box_list_item.dart';
+import 'package:bluegreen/src/pages/Q&A/diagnosis_result/diagnosis_result_controller.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/box_list_item.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
-import 'package:ripple_animation/ripple_animation.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -19,6 +18,7 @@ class DiagnosisResultsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     var height = MediaQuery.of(context).size.height;
+    var width = MediaQuery.of(context).size.width;
 
     List<Widget> myTabViews = <Widget>[
       buildTabContent(height),
@@ -104,7 +104,7 @@ class DiagnosisResultsScreen extends StatelessWidget {
               SizedBox(
                 height: height / 20,
               ),
-              Center(child: buildMarketPlaceBanner()),
+              Center(child: buildMarketPlaceBanner(width)),
               SizedBox(
                 height: height / 20,
               ),
@@ -357,7 +357,6 @@ class DiagnosisResultsScreen extends StatelessWidget {
   }
 
   Widget buildTypeDePeauEtPreoccupation(height) {
-    Key _key = UniqueKey();
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: 20.w),
       child: Column(
@@ -367,21 +366,21 @@ class DiagnosisResultsScreen extends StatelessWidget {
               Positioned(
                 right: 30.w,
                 top: 30.h,
-                child: Center(
-                  child: RippleAnimation(
-                      repeat: true,
-                      key: _key,
-                      color: ThemeColors.pulseColor,
-                      minRadius: 30.r,
-                      //  duration: const Duration(milliseconds: 5000),
-                      //delay: const Duration(milliseconds: 5000),
-                      ripplesCount: 3,
-                      child: Icon(
-                        Icons.check,
-                        color: ThemeColors.whiteColor,
-                        size: 22.sp,
-                      )),
-                ),
+                child: const Center(
+                    // child: RippleAnimation(
+                    //     repeat: true,
+                    //     key: _key,
+                    //     color: ThemeColors.pulseColor,
+                    //     minRadius: 30.r,
+                    //     //  duration: const Duration(milliseconds: 5000),
+                    //     //delay: const Duration(milliseconds: 5000),
+                    //     ripplesCount: 3,
+                    //     child: Icon(
+                    //       Icons.check,
+                    //       color: ThemeColors.whiteColor,
+                    //       size: 22.sp,
+                    //     )),
+                    ),
               ),
               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -492,14 +491,22 @@ class DiagnosisResultsScreen extends StatelessWidget {
                   fontSize: 16.sp,
                 ),
               ),
-              Text(
-                "Tout voir »",
-                style: TextStyle(
-                  color: ThemeColors.whiteColor,
-                  fontWeight: FontWeight.w600,
-                  fontFamily: 'Source Serif Pro',
-                  letterSpacing: -0.5,
-                  fontSize: 14.sp,
+              Material(
+                color: Colors.transparent,
+                child: InkWell(
+                  onTap: () {
+                    Get.toNamed("/recommanded_boxes");
+                  },
+                  child: Text(
+                    "Tout voir »",
+                    style: TextStyle(
+                      color: ThemeColors.whiteColor,
+                      fontWeight: FontWeight.w600,
+                      fontFamily: 'Source Serif Pro',
+                      letterSpacing: -0.5,
+                      fontSize: 14.sp,
+                    ),
+                  ),
                 ),
               ),
             ],
@@ -519,17 +526,20 @@ class DiagnosisResultsScreen extends StatelessWidget {
         isDiscounted: true,
         discountPercentage: 20,
         title: "Ombre zest d`orange",
+        isRecommandation: true,
         price: 250,
       ),
       BoxListItem(
         isDiscounted: false,
         discountPercentage: 20,
         title: "Ombre zest d`orange",
+        isRecommandation: true,
         price: 250,
       ),
       BoxListItem(
         isDiscounted: true,
         discountPercentage: 50,
+        isRecommandation: true,
         title: "Ombre zest d`orange",
         price: 250,
       ),
@@ -572,14 +582,20 @@ class DiagnosisResultsScreen extends StatelessWidget {
                   fontSize: 18.sp,
                 ),
               ),
-              Text(
-                "Tout voir »",
-                style: TextStyle(
-                  color: ThemeColors.whiteColor,
-                  fontWeight: FontWeight.w600,
-                  fontFamily: 'Source Serif Pro',
-                  letterSpacing: -0.5,
-                  fontSize: 14.sp,
+              Material(
+                color: Colors.transparent,
+                child: InkWell(
+                  onTap: () => Get.toNamed("/recommanded_products"),
+                  child: Text(
+                    "Tout voir »",
+                    style: TextStyle(
+                      color: ThemeColors.whiteColor,
+                      fontWeight: FontWeight.w600,
+                      fontFamily: 'Source Serif Pro',
+                      letterSpacing: -0.5,
+                      fontSize: 14.sp,
+                    ),
+                  ),
                 ),
               ),
             ],
@@ -608,13 +624,11 @@ class DiagnosisResultsScreen extends StatelessWidget {
     );
   }
 
-  Widget buildMarketPlaceBanner() {
+  Widget buildMarketPlaceBanner(width) {
     return Stack(
-      // ignore: deprecated_member_use
-      overflow: Overflow.visible,
       children: [
         Container(
-          width: 320.w,
+          width: width - 80.w,
           height: 145.h,
           decoration: BoxDecoration(
               color: ThemeColors.whiteColor,

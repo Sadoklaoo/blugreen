@@ -1,4 +1,4 @@
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 
 import 'circle_painter.dart';

@@ -1,12 +1,20 @@
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/shimmer_widget.dart';
+import 'package:bluegreen/src/pages/box_details/box_details.dart';
+import 'package:bluegreen/src/pages/box_details/box_details_controller.dart';
+import 'package:bluegreen/src/pages/box_recommanded_details/box_recommanded_details.dart';
+import 'package:bluegreen/src/pages/box_recommanded_details/box_recommanded_details_controller.dart';
+import 'package:bluegreen/src/pages/root/fragments/home_fragment/home_fragment_controller.dart';
+import 'package:bluegreen/src/pages/root/root_controller.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/shimmer_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:get/get.dart';
 import 'package:shimmer/shimmer.dart';
 
 class BoxListItem extends StatelessWidget {
   final bool isDiscounted;
+  final bool isRecommandation;
   final int discountPercentage;
   final String title;
   final double price;
@@ -14,6 +22,7 @@ class BoxListItem extends StatelessWidget {
   // ignore: use_key_in_widget_constructors
   const BoxListItem({
     required this.isDiscounted,
+    required this.isRecommandation,
     required this.discountPercentage,
     required this.title,
     required this.price,
@@ -22,44 +31,82 @@ class BoxListItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // return buildShimmer();
-    return Container(
-      width: 315.w,
-      decoration: BoxDecoration(
-          color: ThemeColors.imageGreyColor,
-          borderRadius: BorderRadius.circular(5)),
-      child: Stack(children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.start,
-          children: [
-            Padding(
-              padding: EdgeInsets.only(left: 30.0.w),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisAlignment: MainAxisAlignment.spaceAround,
-                children: [
-                  SizedBox(
-                    width: 120.w,
-                    child: Text(
-                      title,
-                      style: boxTitleTextStyle,
+    return InkWell(
+      onTap: () {
+        if (isRecommandation) {
+          Navigator.push(context, MaterialPageRoute(builder: (context) {
+            Get.lazyPut(() => BoxRecommandedDetailsController());
+
+            return BoxRecommandedDetailsScreen(
+              // product: product,
+              thumbColor: ThemeColors.pulseColor,
+              isAvailable: true,
+              isDiscounted: isDiscounted,
+              allergiesSetted: false,
+              discountPerc: discountPercentage,
+            );
+          }));
+        } else {
+          RootController.to.setDetailPage(true, "Box");
+          Navigator.push(context, MaterialPageRoute(builder: (context) {
+            Get.lazyPut(() => HomeFragmentController());
+            Get.lazyPut(() => BoxDetailsController());
+
+            return BoxDetailsScreen(
+              // product: product,
+              thumbColor: ThemeColors.pulseColor,
+              isAvailable: true,
+              isDiscounted: isDiscounted,
+              allergiesSetted: false,
+              discountPerc: discountPercentage,
+            );
+          }));
+        }
+      },
+      child: Container(
+        width: 315.w,
+        decoration: BoxDecoration(
+            color: ThemeColors.imageGreyColor,
+            borderRadius: BorderRadius.circular(5.r)),
+        child: Stack(children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Padding(
+                padding: EdgeInsets.only(left: 30.0.w),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisAlignment: MainAxisAlignment.spaceAround,
+                  children: [
+                    SizedBox(
+                      width: 120.w,
+                      child: Text(
+                        title,
+                        style: boxTitleTextStyle,
+                      ),
                     ),
-                  ),
-                  Text(
-                    '$price DT',
-                    style: boxPriceTextStyle,
-                  ),
-                ],
+                    Text(
+                      '$price DT',
+                      style: boxPriceTextStyle,
+                    ),
+                  ],
+                ),
               ),
-            ),
-            SizedBox(
-              width: 10.w,
-            ),
-            Image.asset("assets/images/box_image.png"),
-            //   SvgPicture.asset("assets/icons/box_image.svg"),
-          ],
-        ),
-        buildDiscount(),
-      ]),
+
+              Container(
+                decoration:
+                    BoxDecoration(borderRadius: BorderRadius.circular(5.r)),
+                child: Image.asset(
+                  "assets/images/box_image.png",
+                  fit: BoxFit.fitHeight,
+                ),
+              ),
+              //   SvgPicture.asset("assets/icons/box_image.svg"),
+            ],
+          ),
+          buildDiscount(),
+        ]),
+      ),
     );
   }
 
@@ -72,26 +119,16 @@ class BoxListItem extends StatelessWidget {
         child: ShimmerWidget.rectangular(width: 315.w, height: 160.h));
   }
 
-  buildIngredientsCountShimmer() {
-    return Row(
-      children: [
-        ShimmerWidget.circular(width: 15.w, height: 15.h),
-        ShimmerWidget.circular(width: 15.w, height: 15.h),
-        ShimmerWidget.circular(width: 15.w, height: 15.h),
-      ],
-    );
-  }
-
   buildDiscount() {
     return isDiscounted
         ? Positioned(
             right: 0.w,
             child: Container(
-              decoration: const BoxDecoration(
+              decoration: BoxDecoration(
                   color: ThemeColors.remiseColor,
                   borderRadius: BorderRadius.only(
-                      topRight: Radius.circular(5),
-                      bottomLeft: Radius.circular(5))),
+                      topRight: Radius.circular(5.r),
+                      bottomLeft: Radius.circular(5.r))),
               width: 39.w,
               height: 24.h,
               child: Center(

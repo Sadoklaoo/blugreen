@@ -1,16 +1,16 @@
 // ignore_for_file: avoid_print
 
-import 'package:bluegreen_app/src/pages/root/fragments/home_fragment/home_fragment_controller.dart';
+import 'package:bluegreen/src/pages/root/fragments/home_fragment/home_fragment_controller.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:get/get.dart';
 
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/box_list_item.dart';
-import 'package:bluegreen_app/src/widgets/marque_list_item.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/box_list_item.dart';
+import 'package:bluegreen/src/widgets/marque_list_item.dart';
 
 class HomeFragement extends GetView<HomeFragmentController> {
   const HomeFragement({Key? key}) : super(key: key);
@@ -143,6 +143,7 @@ class HomeFragement extends GetView<HomeFragmentController> {
     const List<Widget> boxes = [
       BoxListItem(
         isDiscounted: true,
+        isRecommandation: false,
         discountPercentage: 20,
         title: "Ombre zest d`orange",
         price: 250,
@@ -150,12 +151,14 @@ class HomeFragement extends GetView<HomeFragmentController> {
       BoxListItem(
         isDiscounted: false,
         discountPercentage: 20,
+        isRecommandation: false,
         title: "Ombre zest d`orange",
         price: 250,
       ),
       BoxListItem(
         isDiscounted: true,
         discountPercentage: 50,
+        isRecommandation: false,
         title: "Ombre zest d`orange",
         price: 250,
       ),

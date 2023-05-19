@@ -1,8 +1,8 @@
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:bluegreen_app/src/widgets/custom_app_bar.dart';
+import 'package:bluegreen/src/widgets/custom_app_bar.dart';
 
 class FaqScreen extends StatelessWidget {
   const FaqScreen({Key? key}) : super(key: key);
@@ -14,7 +14,8 @@ class FaqScreen extends StatelessWidget {
         50,
         (index) => {
               "id": index,
-              "question": "This is a generated quetion number $index to see response you have to expand it?",
+              "question":
+                  "This is a generated quetion number $index to see response you have to expand it?",
               "reponse":
                   "This is the main content of item $index. It is very long and you have to expand the tile to see it. consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. "
             });
@@ -123,7 +124,7 @@ class FaqScreen extends StatelessWidget {
         ),
         Padding(
           padding: EdgeInsets.symmetric(vertical: 5.0.h),
-          child: Text(response,style: faqDescriptionOpenedTextStyle),
+          child: Text(response, style: faqDescriptionOpenedTextStyle),
         )
       ],
     );

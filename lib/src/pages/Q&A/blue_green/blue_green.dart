@@ -1,6 +1,6 @@
-import 'package:bluegreen_app/src/pages/Q&A/blue_green/blue_green_controller.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/custom_widgets.dart';
+import 'package:bluegreen/src/pages/Q&A/blue_green/blue_green_controller.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/custom_widgets.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

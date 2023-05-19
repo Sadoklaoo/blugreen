@@ -1,6 +1,6 @@
 // ignore_for_file: avoid_print
 
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -226,8 +226,8 @@ class SignUpScreen extends StatelessWidget {
                                       fontWeight: FontWeight.w200)),
                             ],
                           ),
-                          Row(
-                            children: const [
+                          const Row(
+                            children: [
                               Expanded(child: Divider()),
                             ],
                           )
@@ -258,8 +258,8 @@ class SignUpScreen extends StatelessWidget {
                                       fontWeight: FontWeight.w200)),
                             ],
                           ),
-                          Row(
-                            children: const [
+                          const Row(
+                            children: [
                               Expanded(child: Divider()),
                             ],
                           )
@@ -287,7 +287,7 @@ class SignUpScreen extends StatelessWidget {
                             ),
                           ),
                           style: ElevatedButton.styleFrom(
-                            primary: ThemeColors.primaryAccentColor,
+                            backgroundColor: ThemeColors.primaryAccentColor,
                           ),
                         ),
                       ),

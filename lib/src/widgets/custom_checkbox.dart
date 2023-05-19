@@ -1,4 +1,4 @@
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 
 class MyCheckbox extends StatefulWidget {
@@ -37,13 +37,14 @@ class _MyCheckboxState extends State<MyCheckbox> {
               : Container(
                   decoration: const BoxDecoration(
                     shape: BoxShape.circle,
-                      color: ThemeColors.searchborderGreyColor,
+                    color: ThemeColors.searchborderGreyColor,
                   ),
                   padding: const EdgeInsets.all(5.0),
                   child: const Icon(
                     Icons.check,
                     size: 20.0,
-                    color: Colors.white,                ),
+                    color: Colors.white,
+                  ),
                 ),
         ));
   }

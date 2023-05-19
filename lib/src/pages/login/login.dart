@@ -1,4 +1,4 @@
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -93,7 +93,7 @@ class LoginScreen extends StatelessWidget {
                       height: 40.h,
                     ),
                     Padding(
-                      padding: EdgeInsets.only(left: 30.0.w, right: 30.0.w),
+                      padding: EdgeInsets.symmetric(horizontal: 30.0.w),
                       child: TextFormField(
                         decoration: const InputDecoration(
                           labelText: "Email",
@@ -173,7 +173,7 @@ class LoginScreen extends StatelessWidget {
                             ),
                           ),
                           style: ElevatedButton.styleFrom(
-                            primary: ThemeColors.primaryAccentColor,
+                            backgroundColor: ThemeColors.primaryAccentColor,
                           ),
                         ),
                       ),

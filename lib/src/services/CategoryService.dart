@@ -3,8 +3,8 @@
 import 'dart:convert' as convert;
 import 'dart:convert';
 
-import 'package:bluegreen_app/src/models/CategoryDTO.dart';
-import 'package:bluegreen_app/src/utils/app_config.dart';
+import 'package:bluegreen/src/models/CategoryDTO.dart';
+import 'package:bluegreen/src/utils/app_config.dart';
 import 'package:http/http.dart' as http;
 
 class CategoryService {

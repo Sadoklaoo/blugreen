@@ -1,13 +1,13 @@
 // ignore_for_file: invalid_use_of_protected_member
 
-import 'package:bluegreen_app/src/pages/root/fragments/cart_fragment/cart_fragment_controller.dart';
-import 'package:bluegreen_app/src/utils/app_design.dart';
+import 'package:bluegreen/src/pages/root/fragments/cart_fragment/cart_fragment_controller.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
 import 'package:dotted_border/dotted_border.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 
 class CartFragement extends GetView<CartFragmentController> {
   const CartFragement({Key? key}) : super(key: key);
@@ -69,7 +69,7 @@ class CartFragement extends GetView<CartFragmentController> {
                                   width: 315.w, height: 48.h),
                               child: ElevatedButton(
                                 onPressed: () {
-                                  Get.toNamed("/order_pending");
+                                  Get.toNamed("/order_confirmation");
                                 },
                                 child: Text(
                                   "Payer",
@@ -81,7 +81,7 @@ class CartFragement extends GetView<CartFragmentController> {
                                   ),
                                 ),
                                 style: ElevatedButton.styleFrom(
-                                  primary: ThemeColors.primaryColor,
+                                  backgroundColor: ThemeColors.primaryColor,
                                 ),
                               ),
                             ),

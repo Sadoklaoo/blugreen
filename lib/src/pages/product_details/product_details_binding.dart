@@ -1,4 +1,4 @@
-import 'package:bluegreen_app/src/pages/product_details/product_details_controller.dart';
+import 'package:bluegreen/src/pages/product_details/product_details_controller.dart';
 import 'package:get/get.dart';
 
 class ProductDetailsBinding extends Bindings {

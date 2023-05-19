@@ -1,9 +1,9 @@
-import 'package:bluegreen_app/src/pages/product_details/product_details_controller.dart';
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/box_list_item.dart';
-import 'package:bluegreen_app/src/widgets/custom_widgets.dart';
-import 'package:bluegreen_app/src/widgets/product_list_item.dart';
+import 'package:bluegreen/src/pages/product_details/product_details_controller.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/box_list_item.dart';
+import 'package:bluegreen/src/widgets/custom_widgets.dart';
+import 'package:bluegreen/src/widgets/product_list_item.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -62,10 +62,10 @@ class ProductDetailsScreen extends StatelessWidget {
     List<Widget> myTabViews = <Widget>[
       Padding(
         padding: EdgeInsets.symmetric(horizontal: 30.w),
-        child: SingleChildScrollView(
+        child: const SingleChildScrollView(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
-            children: const [
+            children: [
               Text(
                   "Formulé sans silicone, ce shampooing renforce et épaissit les cheveux fins et fragiles. Il agit directement sur la fibre capillaire en lui apportant plus de matière, la rendant ainsi plus volumineuse. Plus forts et plus résistants, les cheveux paraissent visiblement plus denses. "),
               Padding(
@@ -110,10 +110,10 @@ class ProductDetailsScreen extends StatelessWidget {
       ),
       Padding(
         padding: EdgeInsets.symmetric(horizontal: 30.w),
-        child: SingleChildScrollView(
+        child: const SingleChildScrollView(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
-            children: const [
+            children: [
               Text(
                   "Sur cheveux mouillés, massez délicatement le cuir chevelu en effectuant des gestes circulaires et pressions pour stimuler la micro-circulation."),
               Padding(
@@ -172,10 +172,10 @@ class ProductDetailsScreen extends StatelessWidget {
       ),
       Padding(
         padding: EdgeInsets.symmetric(horizontal: 30.w),
-        child: SingleChildScrollView(
+        child: const SingleChildScrollView(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
-            children: const [
+            children: [
               Text("Fortifiant"),
               Padding(
                 padding: EdgeInsets.symmetric(vertical: 8.0),
@@ -192,10 +192,10 @@ class ProductDetailsScreen extends StatelessWidget {
       ),
       Padding(
         padding: EdgeInsets.symmetric(horizontal: 30.w),
-        child: SingleChildScrollView(
+        child: const SingleChildScrollView(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
-            children: const [
+            children: [
               Text(
                   "AQUA/WATER - SODIUM LAURETH SULFATE - COCO-GLUCOSIDE - COCO-BETAINE - ROSMARINUS OFFICINALIS (ROSEMARY) LEAF OIL - CITRUS LIMON (LEMON) PEEL OIL - JUNIPERUS COMMUNIS FRUIT OIL - CANANGA ODORATA FLOWER OIL - JUNIPERUS VIRGINIANA OIL - HYDROLYZED VEGETABLE PROTEIN - HYDROGENATED VEGETABLE GLYCERIDES CITRATE - SODIUM CHLORIDE - CITRIC ACID - GLYCERYL OLEATE - POLYQUATERNIUM-10 - SODIUM ACETATE - ISOPROPYL ALCOHOL - TOCOPHEROL - LECITHIN - ASCORBYL PALMITATE - SODIUM BENZOATE - PARFUM/FRAGRANCE - LIMONENE - LINALOOL – CITRONELLO"),
             ],
@@ -623,8 +623,6 @@ class ProductDetailsScreen extends StatelessWidget {
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: 30.0.w),
       child: Stack(
-        // ignore: deprecated_member_use
-        overflow: Overflow.visible,
         children: [
           Container(
             decoration: BoxDecoration(
@@ -714,7 +712,7 @@ class ProductDetailsScreen extends StatelessWidget {
   }
 
   buildIndexedStackWithRow() {
-    return Column(
+    return const Column(
       children: [Row()],
     );
   }
@@ -764,9 +762,9 @@ class ProductDetailsScreen extends StatelessWidget {
           SizedBox(
             height: 10.h,
           ),
-          Row(
+          const Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: const [
+            children: [
               ProductListItem(
                   isDiscounted: false,
                   discountPercentage: 20,
@@ -826,18 +824,21 @@ class ProductDetailsScreen extends StatelessWidget {
         isDiscounted: true,
         discountPercentage: 20,
         title: "Ombre zest d`orange",
+        isRecommandation: false,
         price: 250,
       ),
       BoxListItem(
         isDiscounted: false,
         discountPercentage: 20,
         title: "Ombre zest d`orange",
+        isRecommandation: false,
         price: 250,
       ),
       BoxListItem(
         isDiscounted: true,
         discountPercentage: 50,
         title: "Ombre zest d`orange",
+        isRecommandation: false,
         price: 250,
       ),
     ];
@@ -886,9 +887,9 @@ class ProductDetailsScreen extends StatelessWidget {
                   Text(name.toUpperCase()),
                 ],
               ),
-              Row(
+              const Row(
                 mainAxisAlignment: MainAxisAlignment.start,
-                children: const [
+                children: [
                   Text('Fonction : '),
                   Text("Antioxydant"),
                 ],

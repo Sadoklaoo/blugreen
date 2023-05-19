@@ -1,6 +1,6 @@
+import 'package:bluegreen/src/pages/root/root_controller.dart';
 import 'package:flutter/material.dart';
 
-import '../../root_controller.dart';
 import 'explore_detail_page.dart';
 
 class Explore extends StatelessWidget {
@@ -31,7 +31,7 @@ class Explore extends StatelessWidget {
       children: [
         GestureDetector(
           onTap: () {
-            RootController.to.setDetailPage(true);
+            RootController.to.setDetailPage(true, "test");
             Navigator.push(
                 context,
                 MaterialPageRoute(

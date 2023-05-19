@@ -1,5 +1,5 @@
-import 'package:bluegreen_app/src/pages/Q&A/template/template_controller.dart';
-import 'package:bluegreen_app/src/widgets/custom_widgets.dart';
+import 'package:bluegreen/src/pages/Q&A/template/template_controller.dart';
+import 'package:bluegreen/src/widgets/custom_widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';

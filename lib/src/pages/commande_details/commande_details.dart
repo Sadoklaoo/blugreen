@@ -1,5 +1,5 @@
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -208,8 +208,9 @@ class CommandeDetailsScreen extends StatelessWidget {
                                         child: Text('Voir le produit',
                                             style: viewProduct),
                                         style: OutlinedButton.styleFrom(
+                                            foregroundColor:
+                                                ThemeColors.primaryColor,
                                             minimumSize: Size(300.w, 30.h),
-                                            primary: ThemeColors.primaryColor,
                                             backgroundColor: Colors.white,
                                             side: BorderSide(
                                                 color: ThemeColors.primaryColor,

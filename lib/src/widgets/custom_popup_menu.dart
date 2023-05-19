@@ -1,6 +1,6 @@
 // ignore_for_file: deprecated_member_use
 
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
@@ -40,7 +40,6 @@ class CustomPopupMenu extends StatelessWidget {
         insetPadding: EdgeInsets.symmetric(horizontal: 25.w),
         clipBehavior: Clip.antiAliasWithSaveLayer,
         child: Stack(
-          overflow: Overflow.visible,
           alignment: Alignment.center,
           children: [
             Container(

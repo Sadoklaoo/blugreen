@@ -1,8 +1,8 @@
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:bluegreen_app/src/widgets/custom_app_bar.dart';
+import 'package:bluegreen/src/widgets/custom_app_bar.dart';
 
 class PaymentOptionsScreen extends StatelessWidget {
   const PaymentOptionsScreen({Key? key}) : super(key: key);
@@ -61,21 +61,25 @@ class PaymentOptionsScreen extends StatelessWidget {
         child: InkWell(
           borderRadius: BorderRadius.circular(15.r),
           onTap: () {},
-          child: Padding(
-            padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 20.h),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.max,
-              children: [
-                Text(
-                  title,
-                  style: shippmentChoiceTitleEnable,
-                ),
-                Text(
-                  desc,
-                  style: shippmentChoiceDescEnable,
-                )
-              ],
+          child: SizedBox(
+            width: 700.w,
+            height: 110.h,
+            child: Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 20.h),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.max,
+                children: [
+                  Text(
+                    title,
+                    style: shippmentChoiceTitleEnable,
+                  ),
+                  Text(
+                    desc,
+                    style: shippmentChoiceDescEnable,
+                  )
+                ],
+              ),
             ),
           ),
         ),

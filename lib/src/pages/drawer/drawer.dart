@@ -1,5 +1,5 @@
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -94,8 +94,9 @@ class DrawerScreen extends StatelessWidget {
           type: MaterialType.transparency,
           child: InkWell(
             onTap: () {
-            //  Get.toNamed("/intro");
-              Get.toNamed("/other_profile_info");
+              //  Get.toNamed("/intro");
+              //   Get.toNamed("/other_profile_info");
+              Get.toNamed("/diagnosis_result");
             },
             child: ListTile(
               title: Text(

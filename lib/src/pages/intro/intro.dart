@@ -1,9 +1,9 @@
 // ignore_for_file: avoid_print
 
-import 'package:bluegreen_app/src/pages/intro/intro_controller.dart';
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/custom_widgets.dart';
+import 'package:bluegreen/src/pages/intro/intro_controller.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/custom_widgets.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -74,9 +74,7 @@ class IntroScreen extends StatelessWidget {
         // title: "",
         titleWidget: Container(),
         decoration: const PageDecoration(
-            titlePadding: EdgeInsets.all(0),
-            bodyFlex: 3,
-            imageFlex: 6),
+            titlePadding: EdgeInsets.all(0), bodyFlex: 3, imageFlex: 6),
         bodyWidget: Padding(
           padding: EdgeInsets.symmetric(horizontal: 30.w),
           child: Text(
@@ -97,9 +95,7 @@ class IntroScreen extends StatelessWidget {
       PageViewModel(
         titleWidget: Container(),
         decoration: const PageDecoration(
-            titlePadding: EdgeInsets.all(0),
-            bodyFlex: 3,
-            imageFlex: 6),
+            titlePadding: EdgeInsets.all(0), bodyFlex: 3, imageFlex: 6),
         bodyWidget: Padding(
           padding: EdgeInsets.symmetric(horizontal: 30.w),
           child: Text(
@@ -120,9 +116,7 @@ class IntroScreen extends StatelessWidget {
       PageViewModel(
         titleWidget: Container(),
         decoration: const PageDecoration(
-            titlePadding: EdgeInsets.all(0),
-            bodyFlex: 3,
-            imageFlex: 6),
+            titlePadding: EdgeInsets.all(0), bodyFlex: 3, imageFlex: 6),
         bodyWidget: Padding(
           padding: EdgeInsets.symmetric(horizontal: 30.w),
           child: Text(
@@ -143,9 +137,7 @@ class IntroScreen extends StatelessWidget {
       PageViewModel(
         titleWidget: Container(),
         decoration: const PageDecoration(
-            titlePadding: EdgeInsets.all(0),
-            bodyFlex: 3,
-            imageFlex: 6),
+            titlePadding: EdgeInsets.all(0), bodyFlex: 3, imageFlex: 6),
         bodyWidget: Padding(
           padding: EdgeInsets.symmetric(horizontal: 30.w),
           child: Text.rich(TextSpan(children: <InlineSpan>[
@@ -173,9 +165,7 @@ class IntroScreen extends StatelessWidget {
       PageViewModel(
         titleWidget: Container(),
         decoration: const PageDecoration(
-            titlePadding: EdgeInsets.all(0),
-            bodyFlex: 3,
-            imageFlex: 6),
+            titlePadding: EdgeInsets.all(0), bodyFlex: 3, imageFlex: 6),
         bodyWidget: Padding(
           padding: EdgeInsets.symmetric(horizontal: 30.w),
           child: Column(

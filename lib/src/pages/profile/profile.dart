@@ -1,5 +1,5 @@
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -119,7 +119,7 @@ class ProfileScreen extends StatelessWidget {
                                       style: infoEditButtonTitle),
                                 ),
                                 style: ElevatedButton.styleFrom(
-                                  primary: ThemeColors.primaryColor,
+                                  backgroundColor: ThemeColors.primaryColor,
                                 ),
                               ),
                             ),
@@ -142,8 +142,6 @@ class ProfileScreen extends StatelessWidget {
 
   buildFidBanner() {
     return Stack(
-      // ignore: deprecated_member_use
-      overflow: Overflow.visible,
       children: [
         Container(
           width: 300.w,
@@ -205,8 +203,6 @@ class ProfileScreen extends StatelessWidget {
 
   buildParBanner() {
     return Stack(
-      // ignore: deprecated_member_use
-      overflow: Overflow.visible,
       children: [
         Container(
           width: 300.w,

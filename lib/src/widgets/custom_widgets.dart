@@ -1,6 +1,6 @@
-import 'package:bluegreen_app/src/pages/Q&A/template/template.dart';
-import 'package:bluegreen_app/src/pages/Q&A/template/template_binding.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/pages/Q&A/template/template.dart';
+import 'package:bluegreen/src/pages/Q&A/template/template_binding.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:dots_indicator/dots_indicator.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -150,7 +150,7 @@ class CustomWidget {
               ),
             ),
             style: ElevatedButton.styleFrom(
-              primary: ThemeColors.primaryAccentColor,
+              backgroundColor: ThemeColors.primaryAccentColor,
             ),
           ),
         ),
@@ -176,7 +176,7 @@ class CustomWidget {
             ),
           ),
           style: ElevatedButton.styleFrom(
-            primary: ThemeColors.primaryAccentColor,
+            backgroundColor: ThemeColors.primaryAccentColor,
           ),
         ),
       ),
@@ -215,7 +215,7 @@ class CustomWidget {
             ),
           ),
           style: ElevatedButton.styleFrom(
-            primary: ThemeColors.primaryAccentColor,
+            backgroundColor: ThemeColors.primaryAccentColor,
           ),
         ),
       ),
@@ -240,7 +240,7 @@ class CustomWidget {
             ),
           ),
           style: ElevatedButton.styleFrom(
-            primary: ThemeColors.primaryColor,
+            backgroundColor: ThemeColors.primaryColor,
           ),
         ),
       ),
@@ -429,7 +429,7 @@ class CustomWidget {
             ),
           ),
           style: ElevatedButton.styleFrom(
-              primary: btnColor,
+              backgroundColor: btnColor,
               elevation: 1,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(3.r),
@@ -441,8 +441,6 @@ class CustomWidget {
 
   Widget buildFidBanner() {
     return Stack(
-      // ignore: deprecated_member_use
-      overflow: Overflow.visible,
       children: [
         Container(
           width: 300.w,
@@ -679,8 +677,6 @@ class CustomWidget {
 
   Widget buildBanner() {
     return Stack(
-      // ignore: deprecated_member_use
-      overflow: Overflow.visible,
       children: [
         Container(
           width: 288.w,

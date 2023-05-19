@@ -1,8 +1,8 @@
-import 'package:bluegreen_app/src/pages/root/fragments/home_fragment/home_fragment.dart';
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/marque_list_item.dart';
-import 'package:bluegreen_app/src/widgets/product_list_item.dart';
+import 'package:bluegreen/src/pages/root/fragments/home_fragment/home_fragment.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/marque_list_item.dart';
+import 'package:bluegreen/src/widgets/product_list_item.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -50,7 +50,7 @@ class HomeFragmentController extends GetxController
     const HomeFragement().buildCategorieTabView()
   ];
 
-    List<Widget> prods = const [
+  List<Widget> prods = const [
     ProductListItem(
         isDiscounted: false,
         discountPercentage: 20,
@@ -70,7 +70,7 @@ class HomeFragmentController extends GetxController
         thumbColor: ThemeColors.redColor,
         ingredientsCounts: [16, 8, 2]),
     ProductListItem(
-      isWhite: false,
+        isWhite: false,
         isDiscounted: false,
         discountPercentage: 20,
         allergiesSetted: true,
@@ -79,7 +79,7 @@ class HomeFragmentController extends GetxController
         thumbColor: ThemeColors.pulseColor,
         ingredientsCounts: [16, 8, 2]),
     ProductListItem(
-      isWhite: false,
+        isWhite: false,
         isDiscounted: true,
         discountPercentage: 20,
         allergiesSetted: false,

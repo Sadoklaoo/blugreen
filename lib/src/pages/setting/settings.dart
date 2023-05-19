@@ -1,17 +1,17 @@
 // ignore_for_file: import_of_legacy_library_into_null_safe, invalid_use_of_protected_member
 
-import 'package:bluegreen_app/src/pages/setting/settings_controller.dart';
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/custom_checkbox.dart';
-import 'package:bluegreen_app/src/widgets/custom_widgets.dart';
+import 'package:bluegreen/src/pages/setting/settings_controller.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/custom_checkbox.dart';
+import 'package:bluegreen/src/widgets/custom_widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:flutter_switch/flutter_switch.dart';
-import 'package:flutter_tags/flutter_tags.dart';
+
 import 'package:get/get.dart';
-import 'package:bluegreen_app/src/widgets/custom_app_bar.dart';
+import 'package:bluegreen/src/widgets/custom_app_bar.dart';
 import 'package:multi_select_flutter/multi_select_flutter.dart';
 
 class SettingsScreen extends StatelessWidget {
@@ -114,49 +114,49 @@ class SettingsScreen extends StatelessWidget {
                         SizedBox(
                           height: 20.h,
                         ),
-                        Obx(() => controller.Selectedlangues.isNotEmpty
-                            ? Tags(
-                                itemCount: controller.Selectedlangues.length,
-                                spacing: 3.5.w,
-                                itemBuilder: (int index) {
-                                  final item =
-                                      controller.Selectedlangues.value[index];
-                                  return ItemTags(
-                                    // Each ItemTags must contain a Key. Keys allow Flutter to
-                                    // uniquely identify widgets.
-                                    key: Key(index.toString()),
-                                    index: index, // required
-                                    elevation: 0,
-                                    active: false,
-                                    color: ThemeColors.langueTagColor,
-                                    borderRadius: BorderRadius.circular(9.r),
-                                    border: Border.all(
-                                      width: 1,
-                                      color: ThemeColors.langueTagColor,
-                                    ),
-                                    pressEnabled: false,
-                                    title: item,
-                                    combine: ItemTagsCombine.withTextBefore,
-                                    textStyle: TextStyle(
-                                        fontFamily: "Circe",
-                                        fontWeight: FontWeight.bold,
-                                        fontSize: 14.sp),
-
-                                    removeButton: ItemTagsRemoveButton(
-                                      backgroundColor:
-                                          ThemeColors.langueTagColor,
-                                      color: Colors.black,
-                                      // icon: ,
-                                      onRemoved: () {
-                                        controller.Selectedlangues.remove(item);
-                                        //required
-                                        return true;
-                                      },
-                                    ), // OR null,
-                                  );
-                                },
-                              )
-                            : Container()),
+                        // Obx(() => controller.Selectedlangues.isNotEmpty
+                        //     ? Tags(
+                        //         itemCount: controller.Selectedlangues.length,
+                        //         spacing: 3.5.w,
+                        //         itemBuilder: (int index) {
+                        //           final item =
+                        //               controller.Selectedlangues.value[index];
+                        //           return ItemTags(
+                        //             // Each ItemTags must contain a Key. Keys allow Flutter to
+                        //             // uniquely identify widgets.
+                        //             key: Key(index.toString()),
+                        //             index: index, // required
+                        //             elevation: 0,
+                        //             active: false,
+                        //             color: ThemeColors.langueTagColor,
+                        //             borderRadius: BorderRadius.circular(9.r),
+                        //             border: Border.all(
+                        //               width: 1,
+                        //               color: ThemeColors.langueTagColor,
+                        //             ),
+                        //             pressEnabled: false,
+                        //             title: item,
+                        //             combine: ItemTagsCombine.withTextBefore,
+                        //             textStyle: TextStyle(
+                        //                 fontFamily: "Circe",
+                        //                 fontWeight: FontWeight.bold,
+                        //                 fontSize: 14.sp),
+                        //
+                        //             removeButton: ItemTagsRemoveButton(
+                        //               backgroundColor:
+                        //                   ThemeColors.langueTagColor,
+                        //               color: Colors.black,
+                        //               // icon: ,
+                        //               onRemoved: () {
+                        //                 controller.Selectedlangues.remove(item);
+                        //                 //required
+                        //                 return true;
+                        //               },
+                        //             ), // OR null,
+                        //           );
+                        //         },
+                        //       )
+                        //     : Container()),
                         SizedBox(
                           height: 20.h,
                         ),

@@ -1,10 +1,10 @@
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/product_list_item.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/product_list_item.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:bluegreen_app/src/widgets/custom_app_bar.dart';
+import 'package:bluegreen/src/widgets/custom_app_bar.dart';
 
 class FavorisScreen extends StatelessWidget {
   const FavorisScreen({Key? key}) : super(key: key);
@@ -98,7 +98,7 @@ class FavorisScreen extends StatelessWidget {
                               return Stack(
                                 children: [
                                   ProductListItem(
-                                        isWhite: false,
+                                      isWhite: false,
                                       isDiscounted: true,
                                       discountPercentage: 10,
                                       allergiesSetted: false,

@@ -1,8 +1,8 @@
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:bluegreen_app/src/widgets/custom_app_bar.dart';
+import 'package:bluegreen/src/widgets/custom_app_bar.dart';
 
 class ShippmentOptionsScreen extends StatelessWidget {
   const ShippmentOptionsScreen({Key? key}) : super(key: key);

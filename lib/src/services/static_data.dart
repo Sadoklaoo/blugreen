@@ -1,4 +1,4 @@
-import 'package:bluegreen_app/src/models/Product.dart';
+import 'package:bluegreen/src/models/Product.dart';
 
 import '../pages/product_details/product_details_controller.dart';
 

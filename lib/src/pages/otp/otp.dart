@@ -1,6 +1,6 @@
 import 'package:animate_do/animate_do.dart';
-import 'package:bluegreen_app/src/pages/otp/otp_controller.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/pages/otp/otp_controller.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -180,7 +180,7 @@ class OtpScreen extends StatelessWidget {
                             ),
                           ),
                           style: ElevatedButton.styleFrom(
-                            primary: ThemeColors.primaryThirdColor,
+                            backgroundColor: ThemeColors.primaryThirdColor,
                           ),
                         ),
                       ),

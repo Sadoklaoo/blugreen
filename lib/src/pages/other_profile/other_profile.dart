@@ -1,9 +1,8 @@
-
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:bluegreen_app/src/widgets/custom_app_bar.dart';
+import 'package:bluegreen/src/widgets/custom_app_bar.dart';
 import 'package:get/get.dart';
 
 class OtherProfileScreen extends StatelessWidget {
@@ -52,91 +51,89 @@ class OtherProfileScreen extends StatelessWidget {
                     ]),
                 width: width,
                 child: SingleChildScrollView(
-                  child: Column(
-                    children: [
-                      SizedBox(
-                        height: 50.h,
-                      ),
-                      Text('Information personnelles',
+                    child: Column(
+                  children: [
+                    SizedBox(
+                      height: 50.h,
+                    ),
+                    Text('Information personnelles',
+                        style: TextStyle(
+                            color: ThemeColors.textColor,
+                            fontSize: 20.sp,
+                            fontFamily: "Poppins",
+                            fontWeight: FontWeight.w400)),
+                    SizedBox(
+                      height: 10.h,
+                    ),
+                    Padding(
+                      padding: EdgeInsets.symmetric(horizontal: 30.w),
+                      child: SizedBox(
+                        height: 57.h,
+                        child: Text(
+                          'Les recommandations pour votre ami(e), proche Vous seront révélés en quelques coups de pouce',
                           style: TextStyle(
                               color: ThemeColors.textColor,
-                              fontSize: 20.sp,
-                              fontFamily: "Poppins",
-                              fontWeight: FontWeight.w400)),
-                      SizedBox(
-                        height: 10.h,
+                              fontSize: 14.sp,
+                              fontFamily: "Source Serif Pro",
+                              fontWeight: FontWeight.w500),
+                          textAlign: TextAlign.center,
+                        ),
                       ),
-                      Padding(
-                        padding:  EdgeInsets.symmetric(horizontal: 30.w),
-                        child: SizedBox(
-                          height: 57.h,
+                    ),
+                    SizedBox(
+                      height: 10.h,
+                    ),
+                    Padding(
+                      padding: EdgeInsets.only(left: 30.0.w, right: 30.0.w),
+                      child: TextFormField(
+                        decoration: const InputDecoration(
+                          labelText: "Pseudo",
+                        ),
+                        keyboardType: TextInputType.text,
+                        obscureText: false,
+                      ),
+                    ),
+                    SizedBox(
+                      height: 19.h,
+                    ),
+                    Padding(
+                      padding: EdgeInsets.only(left: 30.0.w, right: 30.0.w),
+                      child: TextFormField(
+                        decoration: const InputDecoration(
+                          labelText: "Email",
+                        ),
+                        keyboardType: TextInputType.emailAddress,
+                        obscureText: false,
+                      ),
+                    ),
+                    SizedBox(
+                      height: height / 2.5,
+                    ),
+                    Center(
+                      child: ConstrainedBox(
+                        constraints:
+                            BoxConstraints.tightFor(width: 240.w, height: 44.h),
+                        child: ElevatedButton(
+                          onPressed: () {
+                            Get.toNamed("/startQ&A");
+                          },
                           child: Text(
-                            'Les recommandations pour votre ami(e), proche Vous seront révélés en quelques coups de pouce',
+                            'Suivant',
                             style: TextStyle(
-                                color: ThemeColors.textColor,
-                                fontSize: 14.sp,
-                                fontFamily: "Source Serif Pro",
-                                fontWeight: FontWeight.w500),
-                            textAlign: TextAlign.center,
-                          ),
-                        ),
-                      ),
-                      SizedBox(
-                        height: 10.h,
-                      ),
-                      Padding(
-                        padding: EdgeInsets.only(left: 30.0.w, right: 30.0.w),
-                        child: TextFormField(
-                          decoration: const InputDecoration(
-                            labelText: "Pseudo",
-                          ),
-                          keyboardType: TextInputType.text,
-                          obscureText: false,
-                        ),
-                      ),
-                      SizedBox(
-                        height: 19.h,
-                      ),
-                      Padding(
-                        padding: EdgeInsets.only(left: 30.0.w, right: 30.0.w),
-                        child: TextFormField(
-                          decoration: const InputDecoration(
-                            labelText: "Email",
-                          ),
-                          keyboardType: TextInputType.emailAddress,
-                          obscureText: false,
-                        ),
-                      ),
-
-                      SizedBox(
-                        height: height/2.5,
-                      ),
-                      Center(
-                        child: ConstrainedBox(
-                          constraints:
-                          BoxConstraints.tightFor(width: 240.w, height: 44.h),
-                          child: ElevatedButton(
-                            onPressed: () {
-                              Get.toNamed("/startQ&A");
-                            },
-                            child: Text(
-                              'Suivant',
-                              style: TextStyle(
-                                fontSize: 14.sp,
-                                fontFamily: 'Poppins',
-                                fontWeight: FontWeight.w600,
-                                color: ThemeColors.text2Color,
-                              ),
-                            ),
-                            style: ElevatedButton.styleFrom(
-                              primary: ThemeColors.primaryAccentColor,
+                              fontSize: 14.sp,
+                              fontFamily: 'Poppins',
+                              fontWeight: FontWeight.w600,
+                              color: ThemeColors.text2Color,
                             ),
                           ),
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: ThemeColors.primaryAccentColor,
+                          ),
                         ),
                       ),
-                    ],
-                  )
-                ),
+                    ),
+                  ],
+                )),
               ),
             ),
           ],
@@ -170,7 +167,7 @@ class OtherProfileScreen extends StatelessWidget {
         ),
         Padding(
           padding: EdgeInsets.symmetric(vertical: 5.0.h),
-          child: Text(response,style: faqDescriptionOpenedTextStyle),
+          child: Text(response, style: faqDescriptionOpenedTextStyle),
         )
       ],
     );

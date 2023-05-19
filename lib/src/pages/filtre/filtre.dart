@@ -1,14 +1,14 @@
 // ignore_for_file: unrelated_type_equality_checks, invalid_use_of_protected_member
 
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/custom_widgets.dart';
-import 'package:bluegreen_app/src/widgets/multi_chip.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/custom_widgets.dart';
+import 'package:bluegreen/src/widgets/multi_chip.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:get/get.dart';
-import 'package:bluegreen_app/src/widgets/custom_app_bar.dart';
+import 'package:bluegreen/src/widgets/custom_app_bar.dart';
 import 'filtre_controller.dart';
 
 class FiltreScreen extends StatelessWidget {
@@ -28,8 +28,7 @@ class FiltreScreen extends StatelessWidget {
   }
 
   openBottomSheetPays() {
-    Get.bottomSheet(buildBottomSheetContainerPays(),
-        isScrollControlled: true);
+    Get.bottomSheet(buildBottomSheetContainerPays(), isScrollControlled: true);
   }
 
   @override
@@ -165,12 +164,12 @@ class FiltreScreen extends StatelessWidget {
                           height: 10.h,
                         ),
                         Obx(
-                              () => buildDropdownButton(
+                          () => buildDropdownButton(
                               controller.selectedNations.isNotEmpty
                                   ? fromCountryListToString(
-                                  controller.selectedNations.value)
+                                      controller.selectedNations.value)
                                   : "Choisir un pays",
-                                  openBottomSheetPays),
+                              openBottomSheetPays),
                         ),
                         SizedBox(
                           height: 40.h,
@@ -440,32 +439,32 @@ class FiltreScreen extends StatelessWidget {
                       itemBuilder: (BuildContext context, index) {
                         var item = controller.marques[index];
 
-                        return Obx((){
-
+                        return Obx(() {
                           return CheckboxListTile(
                             title: Text(item),
                             secondary: Container(
                               width: 40.w,
                               height: 40.h,
                               decoration: BoxDecoration(
-                                shape: BoxShape.rectangle,
-                                borderRadius: BorderRadius.circular(3.r),
-                                color: ThemeColors.primaryColor
+                                  shape: BoxShape.rectangle,
+                                  borderRadius: BorderRadius.circular(3.r),
+                                  color: ThemeColors.primaryColor),
+                              child: SvgPicture.asset(
+                                'assets/icons/bg_icon.svg',
+                                fit: BoxFit.scaleDown,
                               ),
-                              child: SvgPicture.asset('assets/icons/bg_icon.svg',fit: BoxFit.scaleDown,),
                             ),
                             onChanged: (bool? value) {
-                                  if (value!) {
-                                    controller.selectedMarques.insert(
-                                        controller.selectedMarques.length, item);
-                                  } else {
-                                    controller.selectedMarques.remove(item);
-                                  }
+                              if (value!) {
+                                controller.selectedMarques.insert(
+                                    controller.selectedMarques.length, item);
+                              } else {
+                                controller.selectedMarques.remove(item);
+                              }
                             },
                             value: controller.selectedMarques.contains(item),
                           );
                         });
-
                       })
                 ],
               ),
@@ -506,8 +505,7 @@ class FiltreScreen extends StatelessWidget {
                       itemBuilder: (BuildContext context, index) {
                         var item = controller.nations[index];
 
-                        return Obx((){
-
+                        return Obx(() {
                           return CheckboxListTile(
                             title: Text(item["name"]),
                             secondary: Container(
@@ -516,9 +514,12 @@ class FiltreScreen extends StatelessWidget {
                               decoration: BoxDecoration(
                                   shape: BoxShape.rectangle,
                                   borderRadius: BorderRadius.circular(3.r),
-                                  color: Colors.transparent
+                                  color: Colors.transparent),
+                              child: SvgPicture.asset(
+                                'icons/flags/svg/' + item["icon"],
+                                package: 'country_icons',
+                                fit: BoxFit.fitWidth,
                               ),
-                              child: SvgPicture.asset('icons/flags/svg/'+item["icon"],package:'country_icons',fit: BoxFit.fitWidth,),
                             ),
                             onChanged: (bool? value) {
                               if (value!) {
@@ -531,12 +532,12 @@ class FiltreScreen extends StatelessWidget {
                             value: controller.selectedNations.contains(item),
                           );
                         });
-
                       })
                 ],
               ),
             )));
   }
+
   Widget buildList(List list) {
     return ListView.builder(
       physics: const NeverScrollableScrollPhysics(),

@@ -1,9 +1,9 @@
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:bluegreen_app/src/widgets/custom_app_bar.dart';
+import 'package:bluegreen/src/widgets/custom_app_bar.dart';
 
 class FidelityScreen extends StatelessWidget {
   const FidelityScreen({Key? key}) : super(key: key);
@@ -278,8 +278,6 @@ class FidelityScreen extends StatelessWidget {
 
   buildFidBanner() {
     return Stack(
-      // ignore: deprecated_member_use
-      overflow: Overflow.visible,
       children: [
         Container(
           width: 300.w,

@@ -1,4 +1,4 @@
-import 'package:bluegreen_app/src/pages/otp/otp_controller.dart';
+import 'package:bluegreen/src/pages/otp/otp_controller.dart';
 import 'package:get/get.dart';
 
 class OtpBinding extends Bindings {

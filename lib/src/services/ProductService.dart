@@ -4,7 +4,7 @@ import 'dart:convert' as convert;
 import 'dart:convert';
 import 'dart:developer';
 
-import 'package:bluegreen_app/src/utils/app_config.dart';
+import 'package:bluegreen/src/utils/app_config.dart';
 import 'package:http/http.dart' as http;
 
 import '../models/ProductDTO.dart';

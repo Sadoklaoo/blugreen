@@ -1,6 +1,6 @@
-import 'package:bluegreen_app/src/pages/otp/otp_controller.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/ripple_animation.dart';
+import 'package:bluegreen/src/pages/otp/otp_controller.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/ripple_animation.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -107,7 +107,7 @@ class PhoneVerifiedScreen extends StatelessWidget {
                       ),
                     ),
                     style: ElevatedButton.styleFrom(
-                      primary: ThemeColors.primaryAccentColor,
+                      backgroundColor: ThemeColors.primaryAccentColor,
                     ),
                   ),
                 ),

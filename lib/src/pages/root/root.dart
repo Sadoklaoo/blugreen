@@ -1,10 +1,10 @@
-import 'package:bluegreen_app/src/pages/drawer/drawer.dart';
-import 'package:bluegreen_app/src/pages/notification/notification.dart';
-import 'package:bluegreen_app/src/pages/root/fragments/cart_fragment/cart_fragment.dart';
-import 'package:bluegreen_app/src/pages/root/fragments/cart_fragment/cart_fragment_controller.dart';
-import 'package:bluegreen_app/src/pages/root/fragments/home_fragment/home_fragment.dart';
-import 'package:bluegreen_app/src/pages/root/fragments/home_fragment/home_fragment_controller.dart';
-import 'package:bluegreen_app/src/pages/root/pages/explore/explore.dart';
+import 'package:bluegreen/src/pages/drawer/drawer.dart';
+import 'package:bluegreen/src/pages/notification/notification.dart';
+import 'package:bluegreen/src/pages/root/fragments/cart_fragment/cart_fragment.dart';
+import 'package:bluegreen/src/pages/root/fragments/cart_fragment/cart_fragment_controller.dart';
+import 'package:bluegreen/src/pages/root/fragments/home_fragment/home_fragment.dart';
+import 'package:bluegreen/src/pages/root/fragments/home_fragment/home_fragment_controller.dart';
+import 'package:bluegreen/src/pages/root/explore/explore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:get/get.dart';
@@ -37,12 +37,15 @@ class Root extends GetView<RootController> {
         body: Obx(
           () => CustomScrollView(
             slivers: [
+              // Dynamic app bar
               buildAppBar(
                   controller.isDetailPageOpen.value,
                   controller.viewAll.value,
                   controller.viewAllName.value,
                   controller.rootPageIndex.value,
-                  context),
+                  context,
+                  // ignore: invalid_use_of_protected_member
+                  controller.openedPages.value),
               SliverToBoxAdapter(
                 child: SizedBox(
                   width: MediaQuery.of(context).size.width,
@@ -74,7 +77,6 @@ class Root extends GetView<RootController> {
                         key: controller.notificationKey,
                         onGenerateRoute: (routeSettings) {
                           return MaterialPageRoute(
-
                             builder: (context) => const NotificationScreen(),
                           );
                         },
@@ -121,11 +123,11 @@ class Root extends GetView<RootController> {
     drawer.currentState!.openDrawer();
   }
 
- Widget  buildAppBar(bool isDetailOpen, bool viewAll, String categorieName,
-      int index, BuildContext context) {
+  Widget buildAppBar(bool isDetailOpen, bool viewAll, String categorieName,
+      int index, BuildContext context, List pageName) {
     if (isDetailOpen) {
       return CustomAppBar(
-        title: "DéTAILS PRODUIT".toUpperCase(),
+        title: "DéTAILS ".toUpperCase() + pageName.last.toUpperCase(),
         appBarColor: Colors.transparent,
         textColor: ThemeColors.detailProdColor,
         leadingIcon: 'assets/icons/long_arrow_left.svg',
@@ -195,11 +197,10 @@ class Root extends GetView<RootController> {
             buildAccount: false,
             isPinned: true,
           );
-
-
-
       }
-      return SliverToBoxAdapter(child: Container(),);
+      return SliverToBoxAdapter(
+        child: Container(),
+      );
     }
   }
 }

@@ -1,4 +1,4 @@
-import 'package:bluegreen_app/src/pages/Q&A/age/age_controller.dart';
+import 'package:bluegreen/src/pages/Q&A/age/age_controller.dart';
 import 'package:get/get.dart';
 
 class AgeBinding extends Bindings {

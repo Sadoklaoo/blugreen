@@ -2,10 +2,10 @@
 
 import 'dart:math';
 
-import 'package:bluegreen_app/src/utils/app_design.dart';
-import 'package:bluegreen_app/src/utils/app_strings.dart';
-import 'package:bluegreen_app/src/utils/app_theme_colors.dart';
-import 'package:bluegreen_app/src/widgets/custom_widgets.dart';
+import 'package:bluegreen/src/utils/app_design.dart';
+import 'package:bluegreen/src/utils/app_strings.dart';
+import 'package:bluegreen/src/utils/app_theme_colors.dart';
+import 'package:bluegreen/src/widgets/custom_widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_lorem/flutter_lorem.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -102,18 +102,18 @@ class OtherProfileInfoScreen extends StatelessWidget {
                           style: profileInfoTextStyle,
                         )),
                     Padding(
-                        padding: EdgeInsets.only(top: 25.h,right: 50.w),
+                        padding: EdgeInsets.only(top: 25.h, right: 50.w),
                         child: Text(
                           'Blugreen vous invite à ajouter le profil de 3 ami(e)s pour  faire le questionnaire à leur place et leur procurer des produits sur mesure.',
                           style: profileInfoDescTextStyle,
                           textAlign: TextAlign.start,
                         )),
                     Padding(
-                        padding: EdgeInsets.only(top: height/10),
+                        padding: EdgeInsets.only(top: height / 10),
                         child: Center(
-                          child: CustomWidget().buildButton("/other_profile", "Commencer"),
-                        )
-                    ),
+                          child: CustomWidget()
+                              .buildButton("/other_profile", "Commencer"),
+                        )),
                   ],
                 ),
               )),

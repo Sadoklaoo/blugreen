@@ -1,4 +1,4 @@
-import 'package:bluegreen_app/src/widgets/custom_popup_menu.dart';
+import 'package:bluegreen/src/widgets/custom_popup_menu.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
